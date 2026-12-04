@@ -1,0 +1,6 @@
+batch 1 {'read': 5100, 'rejected': 50, 'changed': 4951, 'unchanged': 99}
+batch 2 {'read': 5100, 'rejected': 50, 'changed': 5050}
+replay {'read': 5100, 'rejected': 50, 'unchanged': 5050}
+warehouse rows and amount: (7426, 33510834.0)
+quarantine rows: 100
+PASS: replay and reconciliation
